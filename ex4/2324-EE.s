@@ -16,9 +16,6 @@ nelems -> rsi
 *compar -> rdx
 
 comp_sort:
-    push %rbp
-    movq %rsp, %rbp
-
     pushq %rbx   # gap
     pushq %r12   # items
     pushq %r13   # nelems
@@ -74,5 +71,4 @@ end:
     popq %r13
     popq %r12
     popq %rbx
-    popq %rbp
     ret

@@ -1,0 +1,21 @@
+5.
+
+a)
+m1.c
+
+a -> D
+b -> B
+c -> d
+d -> T
+e -> U
+f -> U
+main -> T
+
+m2.c
+
+a -> t
+b -> T
+e -> t
+f -> b
+
+b)

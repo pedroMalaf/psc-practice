@@ -1,0 +1,20 @@
+5
+
+a)
+
+m1.c
+c -> U
+a -> D global .data
+b -> D global .data
+d -> U global und
+e -> t local .text
+main -> T global .text
+
+m2.c
+b -> B global .bss
+a -> b local .bss
+e -> t local .text
+c -> T global .text
+g -> b local .bss
+
+b) b, d,
